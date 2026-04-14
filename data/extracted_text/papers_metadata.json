@@ -1,0 +1,488 @@
+{
+  "1-s2.0-S0168169922005233-main": {
+    "pages": 24,
+    "title": "Generative adversarial networks (GANs) for image augmentation in agriculture: A systematic review",
+    "author": "Yuzhen Lu",
+    "year": 2022
+  },
+  "1-s2.0-S0168169924003156-main": {
+    "pages": 4,
+    "title": "AI for crop production \u2013 Where can large language models (LLMs) provide substantial value?",
+    "author": "Matheus Thomas Kuska",
+    "year": 2024
+  },
+  "1-s2.0-S0168169926000062-main": {
+    "pages": 17,
+    "title": "A generative AI-enhanced multitask learning framework for weed detection and drivable area segmentation in smart agriculture",
+    "author": "Xuewei Chao",
+    "year": 2026
+  },
+  "1-s2.0-S0168169926000700-main": {
+    "pages": 18,
+    "title": "A generative AI-Driven framework integrating CNN-VLM-LLM for intelligent crop disease diagnosis and control strategy generation",
+    "author": "Shuo Yang",
+    "year": 2026
+  },
+  "1-s2.0-S0308521X25003038-main": {
+    "pages": 14,
+    "title": "AI-powered Pheno-Farm Server: Making adaptive farming decisions",
+    "author": "Kenny Paul",
+    "year": 2025
+  },
+  "1-s2.0-S111001682500941X-main": {
+    "pages": 14,
+    "title": "Few-shot agricultural disease detection method using contextual attention generation",
+    "author": "Xin Ning",
+    "year": 2025
+  },
+  "1-s2.0-S1537511021000155-main": {
+    "pages": 11,
+    "title": "Combining generative adversarial networks and agricultural transfer learning for weeds identification",
+    "author": "Borja Espejo-Garcia",
+    "year": 2021
+  },
+  "1-s2.0-S1877050924034707-main": {
+    "pages": 16,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "1-s2.0-S2772375523000886-main": {
+    "pages": 5,
+    "title": "Generate-Paste-Blend-Detect: Synthetic dataset for object detection in the agriculture domain",
+    "author": "Nikolaos Giakoumoglou",
+    "year": 2023
+  },
+  "1-s2.0-S2772375524001953-main": {
+    "pages": 14,
+    "title": "On the application of image augmentation for plant disease detection: A systematic literature review",
+    "author": "Kwame Antwi",
+    "year": 2024
+  },
+  "1-s2.0-S2772375524002193-main": {
+    "pages": 17,
+    "title": "Synthetic meets authentic: Leveraging LLM generated datasets for YOLO11 and YOLOv10-based apple detection through machine vision sensors",
+    "author": "Ranjan Sapkota",
+    "year": 2024
+  },
+  "125114_1_5.0301330": {
+    "pages": 14,
+    "title": "",
+    "author": "",
+    "year": 2026
+  },
+  "2023.emnlp-main.164": {
+    "pages": 17,
+    "title": "",
+    "author": "",
+    "year": 2023
+  },
+  "2304.06136v1": {
+    "pages": 18,
+    "title": "AGI for Agriculture",
+    "author": "Guoyu Lu , Sheng Li , Gengchen Mai , et al.",
+    "year": 2023
+  },
+  "2307.08789v6": {
+    "pages": 20,
+    "title": "",
+    "author": "Ranjan Sapkota",
+    "year": 2025
+  },
+  "2403.05131v2": {
+    "pages": 44,
+    "title": "Sora as an AGI World Model? A Complete Survey on Text-to-Video Generation",
+    "author": "",
+    "year": 2024
+  },
+  "2405.10674v1": {
+    "pages": 20,
+    "title": "",
+    "author": "",
+    "year": 2024
+  },
+  "2407.19679v1": {
+    "pages": 54,
+    "title": "",
+    "author": "Daniel Schmoldt",
+    "year": 2024
+  },
+  "2412.02617v1": {
+    "pages": 25,
+    "title": "",
+    "author": "",
+    "year": 2022
+  },
+  "2503.04788v1": {
+    "pages": 16,
+    "title": "",
+    "author": "Dinesh Jackson Ravindran Charles",
+    "year": 2025
+  },
+  "2507.11974v1": {
+    "pages": 26,
+    "title": "A Review of Generative AI in Aquaculture: Foundations, Applications, and Future Directions for Smart and Sustainable Farming",
+    "author": "Waseem Akram; Muhayy Ud Din; Lyes Saad Soud; Irfan Hussain",
+    "year": 2025
+  },
+  "2511.00107v1": {
+    "pages": 5,
+    "title": "AI Powered High Quality Text to Video Generation with Enhanced Temporal Consistency",
+    "author": "Piyushkumar Patel",
+    "year": null
+  },
+  "2512.19632v1": {
+    "pages": 18,
+    "title": "Generative diffusion models for agricultural AI: plant image generation, indoor-to-outdoor translation, and expert preference alignment",
+    "author": "Da Tan; Michael Beck; Christopher P. Bidinosti; Robert H. Gulden; Christopher J. Henry",
+    "year": 2018
+  },
+  "351_NAOSHI_UCHIHIRA": {
+    "pages": 11,
+    "title": "",
+    "author": "\u677e\u5c3e \u5fb3\u6717",
+    "year": 2025
+  },
+  "41598_2025_Article_5103": {
+    "pages": 24,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "50-57_IJDSML_Human+Digital+Twin": {
+    "pages": 8,
+    "title": "BMRI_6673550 1..15",
+    "author": "https://www.academicpublishers.org/journals/index.php/ijdsml",
+    "year": 2026
+  },
+  "5738-11922-1-PB": {
+    "pages": 26,
+    "title": "Systematic Literature Review of Generative AI and IoT as Key Technologies for Precision Agriculture",
+    "author": "Teodoro Andrade-Mogollon, Javier Gamboa-Cruzado,  Flavio Amayo-Gamboa",
+    "year": 2025
+  },
+  "6": {
+    "pages": 16,
+    "title": "",
+    "author": "Microsoft account",
+    "year": 2026
+  },
+  "Agribot_A_Natural_Language_Generative_Neural_Networks_Engine_for_Agricultural_Applications": {
+    "pages": 6,
+    "title": "Agribot: A Natural Language Generative Neural Networks Engine for Agricultural Applications",
+    "author": "",
+    "year": 2020
+  },
+  "Agricultural   Env Letters - 2024 - Daigh - Communicating the use of artificial intelligence in agricultural and": {
+    "pages": 7,
+    "title": "Communicating the use of artificial intelligence in agricultural and environmental research",
+    "author": "",
+    "year": 2024
+  },
+  "agriculture-2025-003": {
+    "pages": 11,
+    "title": "",
+    "author": "YONIS GULZAR",
+    "year": 2025
+  },
+  "Ai+for+Sustainable+and+Energy-Efficient+Agriculture": {
+    "pages": 26,
+    "title": "",
+    "author": "Nilam Fir",
+    "year": 2025
+  },
+  "ai-07-00012": {
+    "pages": 7,
+    "title": "Artificial Intelligence and Machine Learning for Smart and Sustainable Agriculture",
+    "author": "Arslan Munir",
+    "year": 2026
+  },
+  "applsci-15-07663-v2": {
+    "pages": 42,
+    "title": "Computer Vision Meets Generative Models in Agriculture: Technological Advances, Challenges and Opportunities",
+    "author": "Xirun Min, Yuwen Ye, Shuming Xiong and Xiao Chen",
+    "year": 2025
+  },
+  "Based_Farming_Applications_CVPRW_2024_paper": {
+    "pages": 10,
+    "title": "Generating Diverse Agricultural Data for Vision-Based Farming Applications",
+    "author": "Mikolaj Cieslak; Umabharathi Govindarajan; Alejandro Garcia; Anuradha Chandrashekar; Torsten Hadrich; Aleksander Mendoza-Drosik; Dominik L. Michels; Soren Pirk; Chia-Chun Fu; Wojciech Palubicki",
+    "year": null
+  },
+  "bfj-05-2025-0720en": {
+    "pages": 21,
+    "title": "BFJ-05-2025-0720_proof 121..141",
+    "author": "",
+    "year": 2026
+  },
+  "Cloud_Based_Analytics_for_Sustainable_Ag": {
+    "pages": 11,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "Computer_vision_and_Generative_AI_for_yield_prediction_in_Digital_Agriculture": {
+    "pages": 6,
+    "title": "Computer vision and Generative AI for yield prediction in Digital Agriculture",
+    "author": "",
+    "year": 2024
+  },
+  "Deep_Transfer_Learning_for_UAV-Based_Cross-Crop_Yi": {
+    "pages": 24,
+    "title": "Deep Transfer Learning for UAV-Based Cross-Crop Yield Prediction in Root Crops",
+    "author": "Suraj A. Yadav, Yanbo Huang, Kenny Q. Zhu, Rayyan Haque, Wyatt Young, Lorin Harvey, Mark Hall, Xin Zhang, Nuwan K. Wijewardane, Ruijin Qin, Max Feldman, Haibo Yao and John P. Brooks",
+    "year": 2025
+  },
+  "Determining_evapotranspiration_of_Faba_bean_and_Ch": {
+    "pages": 16,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "DPH-paper-Uddin-2_wvQdJV4": {
+    "pages": 15,
+    "title": "",
+    "author": "",
+    "year": 2024
+  },
+  "e3sconf_star2024_00057": {
+    "pages": 7,
+    "title": "Smart Agriculture Solutions: Harnessing AI and IoT for Crop Management",
+    "author": "Alazzai Waleed Khalid, Obaid Mohammed Kadhim, Abood Baydaa Sh.Z., Jasim Laith",
+    "year": 2024
+  },
+  "Enhanced_CNN_Model_Integrated_with_Generative_AI_for_Real-Time_Pest_and_Disease_Detection_in_Rice_Farming": {
+    "pages": 4,
+    "title": "Enhanced CNN Model Integrated with Generative AI for Real-Time Pest and Disease Detection in Rice Farming",
+    "author": "",
+    "year": 2025
+  },
+  "Exploring_the_Integration_of_Digital_Twin_and_Generative_AI_in_Agriculture": {
+    "pages": 6,
+    "title": "Exploring the Integration of Digital Twin and Generative AI in Agricultur",
+    "author": "Jian Liu (Chinese Academy of Inspection and Quarantine, China), Yongqi Zhou (Hybrid Cloud Solution, SSG/TSD, Lenovo, China), Yu Li (Insititute of Standardization of the XinJiang Uygur Autonomous Region), Yong Li (Institute of Product Quality Supervision and Inspection of the XinJiang Uygur Autonomous Region), Sha Hong (Chinese Academy of Inspection and Quarantine, China), Qiang Li (Institute of Product Quality Supervision and Inspection of the XinJiang Uygur Autonomous Region), Xin Liu (Beijing University of Technology, China), Ming Lu (Hybrid Cloud Solution, SSG/TSD, Lenovo, China), Xing Wang (Taiyuan University of Science and Technology, China)",
+    "year": 2023
+  },
+  "fpls-16-1520163": {
+    "pages": 17,
+    "title": "Decision support system for Lespedeza cuneata production and quality evaluation: a WebGIS dashboard approach to precision agriculture",
+    "author": "Sudhanshu S. Panda",
+    "year": 2025
+  },
+  "fpls-16-1564394": {
+    "pages": 21,
+    "title": "Deep learning-based text generation for plant phenotyping and precision agriculture",
+    "author": "Li Zhu",
+    "year": 2025
+  },
+  "frfst-04-1473357": {
+    "pages": 6,
+    "title": "",
+    "author": "",
+    "year": 2024
+  },
+  "Generative_Adversarial_Networks_GANs_for_Image_Augmentation_in_Farming_A_Review": {
+    "pages": 32,
+    "title": "Generative Adversarial Networks (GANs) for Image Augmentation in Farming: A Review",
+    "author": "",
+    "year": 2024
+  },
+  "Generative_AI-Driven_Digital_Twin_in_the_Manufacturing_Internet_of_Things_A_Comprehensive_Survey": {
+    "pages": 25,
+    "title": "Generative AI-Driven Digital Twin in the Manufacturing Internet of Things: A Comprehensive Survey",
+    "author": "",
+    "year": 2026
+  },
+  "Generative_AI_Sensor_Fusion_for_Secure_Digital_Twin_Ecosystems_A_Standardization-Aligned_Framework_for_Cyber-Physical_Systems": {
+    "pages": 6,
+    "title": "Generative AI Sensor Fusion for Secure Digital Twin Ecosystems: A Standardization-Aligned Framework for Cyber-Physical Systems",
+    "author": "",
+    "year": 2026
+  },
+  "Generative_models_for_inverse_design_of": {
+    "pages": 15,
+    "title": "",
+    "author": "",
+    "year": 2021
+  },
+  "high-et-al-2025-artificial-intelligence-for-agricultural-extension-supporting-transformative-learning-among-smallholder": {
+    "pages": 20,
+    "title": "Artificial Intelligence for Agricultural Extension: Supporting Transformative Learning Among Smallholder Farmers",
+    "author": "",
+    "year": 2025
+  },
+  "Journal of Economic Surveys - 2026 - di Pietro - Artificial Intelligence in Climate and Sustainable Finance  A Blessing or": {
+    "pages": 20,
+    "title": "Artificial Intelligence in Climate and Sustainable Finance: A Blessing or a Curse?",
+    "author": "",
+    "year": 2026
+  },
+  "journal.pone.0268989": {
+    "pages": 19,
+    "title": "Artificial intelligence solutions enabling sustainable agriculture: A bibliometric analysis",
+    "author": "Priya Rani Bhagat, Farheen Naz, Robert Magda",
+    "year": 2022
+  },
+  "JSIAR-M-25-05335": {
+    "pages": 5,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "manuscript-bibiometric_llm_eartharxiv": {
+    "pages": 32,
+    "title": "",
+    "author": "Mermer, Omer",
+    "year": 2025
+  },
+  "Multi-Modal_LLMs_in_Agriculture_A_Comprehensive_Review": {
+    "pages": 31,
+    "title": "Multi-Modal LLMs in Agriculture: A Comprehensive Review",
+    "author": "",
+    "year": 2025
+  },
+  "Paper28263": {
+    "pages": 11,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "preprints202509.0408.v1": {
+    "pages": 19,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "preprints202511.0421.v1": {
+    "pages": 34,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "processes-14-00513": {
+    "pages": 25,
+    "title": "Integration of Artificial Intelligence in Food Processing Technologies",
+    "author": "Ali Ayoub",
+    "year": 2026
+  },
+  "robotics-15-00024": {
+    "pages": 27,
+    "title": "Artificial Intelligence in Agri-Robotics: A Systematic Review of Trends and Emerging Directions Leveraging Bibliometric Tools",
+    "author": "Simona Casini, Pietro Ducange, Francesco Marcelloni, Lorenzo Pollini",
+    "year": 2026
+  },
+  "rsos.201715": {
+    "pages": 15,
+    "title": "untitled",
+    "author": "",
+    "year": 2021
+  },
+  "s00122-025-04942-8": {
+    "pages": 15,
+    "title": "Generative AI for predictive breeding: hopes and caveats",
+    "author": "M. P\u00e9rez-Enciso ",
+    "year": 2025
+  },
+  "s10115-025-02625-w": {
+    "pages": 96,
+    "title": "Deep learning for precision agriculture: a systematic review of methods, challenges, and future directions",
+    "author": "Kishor Chettri ",
+    "year": 2025
+  },
+  "s10479-023-05556-3": {
+    "pages": 45,
+    "title": "Application of machine learning and artificial intelligence on agriculture supply chain: a comprehensive review and future research directions",
+    "author": "Sneha Kumari ",
+    "year": 2023
+  },
+  "s10614-025-11071-3": {
+    "pages": 27,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "s11263-025-02521-4": {
+    "pages": 26,
+    "title": "Insect-Foundation: A Foundation Model and Large Multimodal Dataset for Vision-Language Insect Understanding",
+    "author": "Thanh-Dat Truong ",
+    "year": 2025
+  },
+  "s41598-025-31804-6": {
+    "pages": 27,
+    "title": "",
+    "author": "",
+    "year": 2026
+  },
+  "s41745-025-00490-8": {
+    "pages": 17,
+    "title": "Generative AI as an Interface Between Farmers and AI Algorithms: Opportunities and Challenges",
+    "author": "Wenbo Zhang ",
+    "year": 2026
+  },
+  "s41746-025-01649-4": {
+    "pages": 8,
+    "title": "Multimodal generative AI for interpreting 3D medical images and videos",
+    "author": "Jung-Oh Lee",
+    "year": 2025
+  },
+  "s42835-025-02469-y": {
+    "pages": 9,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "s44279-026-00500-y": {
+    "pages": 30,
+    "title": "",
+    "author": "",
+    "year": 2026
+  },
+  "ssrn-5203726": {
+    "pages": 12,
+    "title": "",
+    "author": "lenovo",
+    "year": 2025
+  },
+  "sustainability-18-00507": {
+    "pages": 40,
+    "title": "A Review of Drones in Smart Agriculture: Issues, Models, Trends, and Challenges",
+    "author": "Javier Gamboa-Cruzado, Jhon Estrada-Gutierrez, Cesar Bustos-Romero, Cristina Alzamora Rivero, Jorge Nolasco Valenzuela, Carlos Andr\u00e9s Tavera Romero, Juan Gamarra-Moreno and Flavio Amayo-Gamboa",
+    "year": 2026
+  },
+  "Sustainable Development - 2025 - S\u00e1nchez\u2010S\u00e1nchez - Trends and Challenges of Sustainable Rural Tourism in the Face of": {
+    "pages": 20,
+    "title": "Trends and Challenges of Sustainable Rural Tourism in the Face of Artificial Intelligence: A Bibliometric Analysis",
+    "author": "",
+    "year": 2026
+  },
+  "symmetry-17-01374": {
+    "pages": 28,
+    "title": "BERNN: A Transformer-BiLSTM Hybrid Model for Cross-Domain Short Text Classification in Agricultural Expert Systems",
+    "author": "Xueyong Li, Menghao Zhang, Xiaojuan Guo, Jiaxin Zhang, Jiaxia Sun, Xianqin Yun, Liyuan Zheng, Wenyue Zhao, Lican Li and Haohao Zhang",
+    "year": 2025
+  },
+  "techrxiv.177031356.68798137_v1": {
+    "pages": 11,
+    "title": "Comprehensive Review on Deep Learning and Foundation Models in Agriculture: Progress, Benchmarks, and Open Challenges",
+    "author": "",
+    "year": 2026
+  },
+  "The_Convergence_of_AI_Machine_Learning_a (1)": {
+    "pages": 14,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "The_Convergence_of_AI_Machine_Learning_a": {
+    "pages": 14,
+    "title": "",
+    "author": "",
+    "year": 2025
+  },
+  "When_Where_and_Which_Navigating_the_Intersection_of_Computer_Vision_and_Generative_AI_for_Strategic_Business_Integration": {
+    "pages": 14,
+    "title": "When, Where, and Which&#x003F;: Navigating the Intersection of Computer Vision and Generative AI for Strategic Business Integration",
+    "author": "",
+    "year": 2023
+  }
+}

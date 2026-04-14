@@ -1,0 +1,63 @@
+{
+  "stats": {
+    "total_papers": 81,
+    "included": 81,
+    "excluded": 0,
+    "text_only": 20,
+    "video_only": 17,
+    "both": 4,
+    "other": 40
+  },
+  "top_models": {
+    "GAN": 7,
+    "Diffusion Model": 4,
+    "CNN": 4,
+    "ChatGPT": 3,
+    "BERT": 2,
+    "Vision Transformer": 2,
+    "VAE": 2,
+    "Stable Diffusion": 1,
+    "YOLO": 1,
+    "RNN/LSTM": 1
+  },
+  "top_applications": {
+    "General agricultural application": 53,
+    "Precision agriculture": 9,
+    "Crop disease detection": 5,
+    "Farm advisory": 5,
+    "Weather forecasting": 5,
+    "Pest management": 4,
+    "Yield prediction": 4,
+    "Weed detection": 3,
+    "Irrigation management": 2,
+    "Crop monitoring": 1
+  },
+  "research_gaps": {
+    "limited_empirical_validation": {
+      "count": 81,
+      "percent": 100.0
+    },
+    "lack_biological_constraints": {
+      "count": 78,
+      "percent": 96.29629629629629
+    },
+    "no_integration_crop_models": {
+      "count": 81,
+      "percent": 100.0
+    },
+    "limited_human_centered_eval": {
+      "count": 77,
+      "percent": 95.06172839506173
+    }
+  },
+  "years": {
+    "2018": 1,
+    "2020": 1,
+    "2021": 3,
+    "2022": 3,
+    "2023": 6,
+    "2024": 12,
+    "2025": 35,
+    "2026": 18
+  }
+}

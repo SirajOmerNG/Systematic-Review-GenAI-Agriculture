@@ -1,0 +1,52 @@
+================================================================================
+SYSTEMATIC REVIEW: GENERATIVE AI IN AGRICULTURE
+Generated: 2026-04-13 19:51:10
+================================================================================
+
+1. SUMMARY STATISTICS
+   Total PDFs processed: 81
+   Included studies: 81
+   Excluded: 0
+   Text‑only: 20
+   Video‑only: 17
+   Both text & video: 4
+
+2. TOP PRIMARY MODELS
+   GAN: 7
+   Diffusion Model: 4
+   CNN: 4
+   ChatGPT: 3
+   BERT: 2
+   Vision Transformer: 2
+   VAE: 2
+   Stable Diffusion: 1
+   YOLO: 1
+   RNN/LSTM: 1
+
+3. MAIN AGRICULTURAL APPLICATIONS
+   General agricultural application: 53
+   Precision agriculture: 9
+   Crop disease detection: 5
+   Farm advisory: 5
+   Weather forecasting: 5
+   Pest management: 4
+   Yield prediction: 4
+   Weed detection: 3
+   Irrigation management: 2
+   Crop monitoring: 1
+
+4. RESEARCH GAPS
+   Limited Empirical Validation: 81 papers (100.0%)
+   Lack Biological Constraints: 78 papers (96.3%)
+   No Integration Crop Models: 81 papers (100.0%)
+   Limited Human Centered Eval: 77 papers (95.1%)
+
+5. PUBLICATION YEARS
+   2018: 1
+   2020: 1
+   2021: 3
+   2022: 3
+   2023: 6
+   2024: 12
+   2025: 35
+   2026: 18
